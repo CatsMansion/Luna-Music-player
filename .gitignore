@@ -1,0 +1,15 @@
+Review/
+Ready/
+__pycache__/
+*.pyc
+*.mp3
+*.mp4
+*.wav
+*.webm
+*.m4a
+*.part
+.env*
+.venv/
+tmp*/
+verify_*.py
+import_tracks.py
